@@ -1,0 +1,41 @@
+{
+  "id": "20261128_171125_reglas_20261128_171125.json",
+  "nombre": "reglas_20261128_171125",
+  "fecha": "2026-11-28 17:11:25",
+  "parametros": {
+    "algoritmo": "apriori",
+    "modo": "columnas_binarias",
+    "columnas": [
+      "producto",
+      "cantidad",
+      "fecha_compra"
+    ],
+    "min_soporte": 0.1,
+    "min_confianza": 0.5,
+    "min_lift": 1.0
+  },
+  "total_reglas": 3,
+  "reglas": [
+    {
+      "antecedentes": "producto_Audífonos",
+      "consecuentes": "cantidad",
+      "soporte": 0.1111,
+      "confianza": 1.0,
+      "lift": 1.0032
+    },
+    {
+      "antecedentes": "producto_Mouse",
+      "consecuentes": "cantidad",
+      "soporte": 0.1365,
+      "confianza": 1.0,
+      "lift": 1.0032
+    },
+    {
+      "antecedentes": "producto_Webcam",
+      "consecuentes": "cantidad",
+      "soporte": 0.1238,
+      "confianza": 1.0,
+      "lift": 1.0032
+    }
+  ]
+}
